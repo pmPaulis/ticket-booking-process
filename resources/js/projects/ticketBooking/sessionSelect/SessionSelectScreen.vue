@@ -1,15 +1,21 @@
 <template>
   <div class="cinema-booking">
     <header class="cinema-hero">
-      <div class="cinema-hero__badge">Premiere</div>
-      <h1 class="cinema-hero__title">{{ movie.title }}</h1>
+      <div class="cinema-hero__badge">
+        Premiere
+      </div>
+      <h1 class="cinema-hero__title">
+        {{ movie.title }}
+      </h1>
       <p class="cinema-hero__meta">
         {{ movie.rating }} · {{ movie.runtime }} · {{ movie.tagline }}
       </p>
     </header>
 
     <section class="cinema-panel">
-      <h2 class="cinema-panel__heading">Choose session</h2>
+      <h2 class="cinema-panel__heading">
+        Choose session
+      </h2>
       <b-row>
         <b-col
           v-for="session in sessions"
@@ -34,7 +40,9 @@
     </section>
 
     <section class="cinema-panel">
-      <h2 class="cinema-panel__heading">Number of tickets</h2>
+      <h2 class="cinema-panel__heading">
+        Number of tickets
+      </h2>
       <input
         class="ticket-count__range"
         type="range"

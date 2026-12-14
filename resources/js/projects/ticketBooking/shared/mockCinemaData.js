@@ -6,9 +6,15 @@ export const MOVIE = {
 };
 
 export const SESSIONS = [
-  { id: 'premiere-7pm', label: 'Premiere · 7:00 PM', hall: 'IMAX 1', price: 24.5, format: 'IMAX 3D' },
-  { id: 'premiere-1030pm', label: 'Late premiere · 10:30 PM', hall: 'IMAX 1', price: 22.0, format: 'IMAX 3D' },
-  { id: 'nextday-2pm', label: 'Friday · 2:00 PM', hall: 'Dolby 4', price: 18.5, format: 'Dolby Atmos' },
+  {
+    id: 'premiere-7pm', label: 'Premiere · 7:00 PM', hall: 'IMAX 1', price: 24.5, format: 'IMAX 3D',
+  },
+  {
+    id: 'premiere-1030pm', label: 'Late premiere · 10:30 PM', hall: 'IMAX 1', price: 22.0, format: 'IMAX 3D',
+  },
+  {
+    id: 'nextday-2pm', label: 'Friday · 2:00 PM', hall: 'Dolby 4', price: 18.5, format: 'Dolby Atmos',
+  },
 ];
 
 /** Rows A–H, seats 1–10; X = occupied */

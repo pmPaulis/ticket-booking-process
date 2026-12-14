@@ -32,21 +32,27 @@
       <bpmn:outgoing>Flow_5</bpmn:outgoing>
     </bpmn:scriptTask>
 
-    <bpmn:userTask id="Task_Confirmation" name="Booking Confirmation" pm:screenRef="${screen:ticket-booking-confirmation}" pm:assignment="requester" pm:allowInterstitial="false">
+    <bpmn:serviceTask id="Task_SendConfirmationEmail" name="Send E-Ticket Confirmation Email" implementation="connector-send-email/processmaker-communication-email-send" pm:config="{&#34;emailServer&#34;:&#34;&#34;,&#34;type&#34;:&#34;text&#34;,&#34;subject&#34;:&#34;Avengers: Doomsday E-Tickets - Ref {{bookingReference}}&#34;,&#34;textBody&#34;:&#34;Hello {{customerName}},\n\nThank you for your purchase! Here are your Avengers: Doomsday Premiere booking details:\n\nBooking Reference: {{bookingReference}}\nSession: {{sessionLabel}}\nSeats: {{selectedSeatsText}}\nSubtotal: ${{subtotal}}\nBooking Fee: ${{bookingFee}}\nTotal Paid: ${{grandTotal}}\n\nPlease show this confirmation email at the cinema entrance.\nEnjoy the premiere!&#34;,&#34;screenRef&#34;:null,&#34;toRecipients&#34;:[{&#34;type&#34;:&#34;email&#34;,&#34;value&#34;:&#34;{{customerEmail}}&#34;}],&#34;ccRecipients&#34;:[],&#34;bccRecipients&#34;:[],&#34;attachments&#34;:[]}">
       <bpmn:incoming>Flow_5</bpmn:incoming>
       <bpmn:outgoing>Flow_6</bpmn:outgoing>
+    </bpmn:serviceTask>
+
+    <bpmn:userTask id="Task_Confirmation" name="Booking Confirmation" pm:screenRef="${screen:ticket-booking-confirmation}" pm:assignment="requester" pm:allowInterstitial="false">
+      <bpmn:incoming>Flow_6</bpmn:incoming>
+      <bpmn:outgoing>Flow_7</bpmn:outgoing>
     </bpmn:userTask>
 
     <bpmn:endEvent id="EndEvent_1" name="Booking Completed">
-      <bpmn:incoming>Flow_6</bpmn:incoming>
+      <bpmn:incoming>Flow_7</bpmn:incoming>
     </bpmn:endEvent>
 
     <bpmn:sequenceFlow id="Flow_1" sourceRef="StartEvent_1" targetRef="Task_SelectSession" />
     <bpmn:sequenceFlow id="Flow_2" sourceRef="Task_SelectSession" targetRef="Task_SelectSeats" />
     <bpmn:sequenceFlow id="Flow_3" sourceRef="Task_SelectSeats" targetRef="Task_Checkout" />
     <bpmn:sequenceFlow id="Flow_4" sourceRef="Task_Checkout" targetRef="Task_ConfirmBooking" />
-    <bpmn:sequenceFlow id="Flow_5" sourceRef="Task_ConfirmBooking" targetRef="Task_Confirmation" />
-    <bpmn:sequenceFlow id="Flow_6" sourceRef="Task_Confirmation" targetRef="EndEvent_1" />
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="Task_ConfirmBooking" targetRef="Task_SendConfirmationEmail" />
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="Task_SendConfirmationEmail" targetRef="Task_Confirmation" />
+    <bpmn:sequenceFlow id="Flow_7" sourceRef="Task_Confirmation" targetRef="EndEvent_1" />
   </bpmn:process>
 
   <bpmndi:BPMNDiagram id="BPMNDiagram_TicketBooking">
@@ -66,11 +72,14 @@
       <bpmndi:BPMNShape id="Shape_Task_ConfirmBooking" bpmnElement="Task_ConfirmBooking">
         <dc:Bounds x="750" y="160" width="120" height="80" />
       </bpmndi:BPMNShape>
-      <bpmndi:BPMNShape id="Shape_Task_Confirmation" bpmnElement="Task_Confirmation">
+      <bpmndi:BPMNShape id="Shape_Task_SendConfirmationEmail" bpmnElement="Task_SendConfirmationEmail">
         <dc:Bounds x="920" y="160" width="120" height="80" />
       </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Task_Confirmation" bpmnElement="Task_Confirmation">
+        <dc:Bounds x="1090" y="160" width="120" height="80" />
+      </bpmndi:BPMNShape>
       <bpmndi:BPMNShape id="Shape_EndEvent_1" bpmnElement="EndEvent_1">
-        <dc:Bounds x="1090" y="182" width="36" height="36" />
+        <dc:Bounds x="1260" y="182" width="36" height="36" />
       </bpmndi:BPMNShape>
 
       <bpmndi:BPMNEdge id="Edge_Flow_1" bpmnElement="Flow_1">
@@ -96,6 +105,10 @@
       <bpmndi:BPMNEdge id="Edge_Flow_6" bpmnElement="Flow_6">
         <di:waypoint x="1040" y="200" />
         <di:waypoint x="1090" y="200" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_7" bpmnElement="Flow_7">
+        <di:waypoint x="1210" y="200" />
+        <di:waypoint x="1260" y="200" />
       </bpmndi:BPMNEdge>
     </bpmndi:BPMNPlane>
   </bpmndi:BPMNDiagram>

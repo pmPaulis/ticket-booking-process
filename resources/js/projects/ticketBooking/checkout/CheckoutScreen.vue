@@ -1,13 +1,21 @@
 <template>
   <div class="checkout">
-    <h2 class="checkout__title">Complete your booking</h2>
+    <h2 class="checkout__title">
+      Complete your booking
+    </h2>
 
     <div class="checkout__card">
       <div class="checkout__poster" />
       <div>
-        <h3 class="checkout__movie">{{ summary.movieTitle }}</h3>
-        <p class="checkout__session">{{ summary.sessionLabel }} · {{ summary.hall }}</p>
-        <p class="checkout__seats">Seats: {{ summary.seats.join(', ') || '—' }}</p>
+        <h3 class="checkout__movie">
+          {{ summary.movieTitle }}
+        </h3>
+        <p class="checkout__session">
+          {{ summary.sessionLabel }} · {{ summary.hall }}
+        </p>
+        <p class="checkout__seats">
+          Seats: {{ summary.seats.join(', ') || '—' }}
+        </p>
       </div>
     </div>
 

@@ -1,6 +1,8 @@
 <template>
   <div class="seat-map">
-    <div class="seat-map__screen">SCREEN</div>
+    <div class="seat-map__screen">
+      SCREEN
+    </div>
     <p class="seat-map__hint">
       Select <strong>{{ effectiveTicketCount }}</strong>
       {{ effectiveTicketCount === 1 ? 'seat' : 'seats' }}

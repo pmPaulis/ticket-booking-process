@@ -1,8 +1,14 @@
 <template>
   <div class="ticket-pass">
-    <div class="ticket-pass__status">Booking Confirmed</div>
-    <h2 class="ticket-pass__movie">{{ movieTitle }}</h2>
-    <p class="ticket-pass__ref">Ref: <strong>{{ bookingReference }}</strong></p>
+    <div class="ticket-pass__status">
+      Booking Confirmed
+    </div>
+    <h2 class="ticket-pass__movie">
+      {{ movieTitle }}
+    </h2>
+    <p class="ticket-pass__ref">
+      Ref: <strong>{{ bookingReference }}</strong>
+    </p>
 
     <div class="ticket-pass__details">
       <div>
