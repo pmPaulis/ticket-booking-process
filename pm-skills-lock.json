@@ -1,0 +1,209 @@
+{
+    "version": 1,
+    "skills": [
+        {
+            "name": "pm4-action-by-email",
+            "digest": "b863d988356c08f0060b483d8af96b6682d09eedc324685974e0b25bbc4d20dd",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-bpmn-beautify",
+            "digest": "a37d6ee113bc37284b0d649c3399651d7a873464042d8b6b4699984ef960b77d",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-collection",
+            "digest": "3c29a62b0ca39ef0cd4ae7a766f08aa9c37082fd39e2e59e96fec6a6d3f28ab4",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-dashboard",
+            "digest": "924873a45e48c1f22d8b1d40a4472e80904cd4dab5b2ce0bf08c9bcb0e1b6013",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-data-connector",
+            "digest": "75886f8c9bae1d8710c24fc3ff7c4a387e4e6ea33bec0c9783f3b9696f0dbc5d",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-decision-table",
+            "digest": "1916ddf8baaba8f5f864548994dde6acb46e17711d28072fb2ec853bc21d89e2",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-docusign",
+            "digest": "0d4ce0a09eb6823e2fd8556b7e6440d352f5c95d254932db11842f8ea3c68d62",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-expressions",
+            "digest": "e8eab6d3157f7c24f2f48686a2f73b899bdbc45b8fd3f66cd1ef1d004d1ed5e7",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-flow-genie",
+            "digest": "de5e5300e541cf86a0e5f35a78c884057dd1bb8d8a576317a4381e0520c209bb",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-form-manual-task",
+            "digest": "8a808ef7053315970cead2e2570a2568ab60f93bbea3ac099138fdfcf02d6334",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-group",
+            "digest": "c825f3f9e6a990003e88324ba974790f300a3aabb9baa908df6e34bcf47f2cdc",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-idp",
+            "digest": "326441e20cefa398454635c7689a47cce452e059a7dd6e7a83d99df736103b79",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-menu",
+            "digest": "595dbccb684671141820e5c1dd1b8379c3b0ca3768e54aa31b333191d480d938",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-overview",
+            "digest": "7918c6e237a10ca516fe3ea4bbc16300b379877bbf787415ac2808d19bc7f3e7",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-pdf-generator",
+            "digest": "3fa2dc1298d6d198e207b0aeae9da32e0e6676014d3c655c0a9a89acc1a34623",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-plugin-setup",
+            "digest": "dcc3c4522472875f147bb5a7029b2f29f6f50af6dfbb9b4cf446cb45ddb8d282",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-pm-block",
+            "digest": "97e130bc48f0d43bdb8bd412d69c00db09d9cec5588c446b77fb4a7c67a4b81a",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-process",
+            "digest": "3cf37c1ae90dc1edcf3a9935f74bf01a2a392c02b0d755e266a69af75aea85a3",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-process-health",
+            "digest": "9a01affc3ce8bdea441a0c9f2d35531bb0231541861f7633cb7e4a4e4d05e897",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-process-refactor",
+            "digest": "7ae96b250d3bb6d10590dd63475c10e8f7ecf3620489d94363cf45bd1287a2ae",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-project",
+            "digest": "5eeeade8bd0e3ad2b3578b99a13beb34308ef72dbf8a639f4d4a1c00536a3c7a",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-project-setup",
+            "digest": "ffad8e3864603c9c86bb3c27d3e53cc2a847ada371b8a2de6da674f2853f9a52",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-screen",
+            "digest": "8ccf7c9507086304ee9ee8b1ee8b5f66c701b8007ed126ce02307c622259ed8b",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-script",
+            "digest": "b5a1404485cb8f8d1ec9558bd183fa155d7c01e6406c16f34fb44510004bd010",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-send-email",
+            "digest": "e40e0fb9a44f2bca55dd02da1d05f72404b85f36c07f5138fda7f654bcc21017",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-signal",
+            "digest": "2365c2a15c06324f28e50b68eda5521a1098806e403527a453bdcf699da70ef7",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-slack",
+            "digest": "4a0716b4c521c188a93e10ca26f402074af606b10573dcb8db0570f9746a3b50",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-sub-process",
+            "digest": "061a8702dfb904e461fad04b0c45e201e16df4de79de7d1408b9d241953ca8f7",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-uipath",
+            "digest": "b81278abb47b3556fe552889d74c9655cfc0529ef5ec2dcb1591d55bc8c36656",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "pm4-web-entry",
+            "digest": "cf2a166af73c4d03febabe3159e1237e50c3dfadbd5b76a76efbed9c8892fd95",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "upsert-process-bpmn",
+            "digest": "a5ff462c3447f888ea106a176fd24add178ea35a480b5b0af5975ec24119563c",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "upsert-screen-yaml",
+            "digest": "8fc74053f328ad81d8b918573d893a6cfaf0a9d8653109faca28a62174a1e84e",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "upsert-script-php",
+            "digest": "01bd37c03d6d773ed197e2d6ff45d4df1168de4b1dc0238e5477608091748d9d",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        {
+            "name": "vue2-pm4-patterns",
+            "digest": "a524a6428fd9c76d1eff185ccebfb63a1e5737e74631fd52a4c264fc189872bc",
+            "catalog_version": "d308ae1789e981b03501e06983316aa8fdff5d4e7785de0272a80b1c045a7b30",
+            "source": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        }
+    ]
+}

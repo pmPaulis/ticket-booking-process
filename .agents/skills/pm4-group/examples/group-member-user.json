@@ -1,0 +1,6 @@
+{
+  "group_id": 12,
+  "member_id": 5,
+  "member_type": "ProcessMaker\\Models\\User",
+  "description": "test QA automation"
+}

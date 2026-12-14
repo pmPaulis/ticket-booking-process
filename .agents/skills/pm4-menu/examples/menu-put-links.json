@@ -1,0 +1,20 @@
+{
+  "name": "NewMenu",
+  "description": "This is a description of menu",
+  "links": [
+    {
+      "text": "LinkA",
+      "icon": "search",
+      "colorVariant": "primary",
+      "url": "https://develop-qa.processmaker.net/cases",
+      "openInNewWindow": true
+    },
+    {
+      "text": "Home",
+      "icon": "home",
+      "colorVariant": "secondary",
+      "url": "/",
+      "openInNewWindow": false
+    }
+  ]
+}

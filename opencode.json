@@ -1,0 +1,30 @@
+{
+    "$schema": "https://opencode.ai/config.json",
+    "mcp": {
+        "mcp-studio": {
+            "type": "remote",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio",
+            "enabled": true
+        },
+        "processmaker-processes": {
+            "type": "remote",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/processes",
+            "enabled": true
+        },
+        "processmaker-screens": {
+            "type": "remote",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/screens",
+            "enabled": true
+        },
+        "processmaker-data-connectors": {
+            "type": "remote",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/data-connectors",
+            "enabled": true
+        },
+        "processmaker-flow-genies": {
+            "type": "remote",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/flow-genies",
+            "enabled": true
+        }
+    }
+}

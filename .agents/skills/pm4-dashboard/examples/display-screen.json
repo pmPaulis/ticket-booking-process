@@ -1,0 +1,78 @@
+{
+  "title": "Operations Overview Screen",
+  "description": "Dashboard layout and daily operations KPIs",
+  "type": "DISPLAY",
+  "screen_category_id": "SCREEN_CATEGORY_ID",
+  "config": [
+    {
+      "name": "Overview",
+      "order": 1,
+      "items": [
+        {
+          "uuid": "00000000-0000-4000-8000-000000000001",
+          "component": "VueRenderPreview",
+          "editor-component": "VueRenderEditor",
+          "editor-control": "VueRenderPreview",
+          "label": "Vue component Editor",
+          "inspector": [],
+          "config": {
+            "icon": "fas fa-pencil-ruler",
+            "interactive": true,
+            "componentName": "DashboardOverview",
+            "templateVue": "<DashboardOverview :user=\"data._user\" />",
+            "handlerVue": "return {};",
+            "renderVarHtml": null,
+            "ignoreMustache": true
+          }
+        },
+        {
+          "uuid": "00000000-0000-4000-8000-000000000002",
+          "component": "SavedSearchChart",
+          "editor-component": "SavedSearchChart",
+          "editor-control": "SavedSearchChart",
+          "label": "Saved Search Chart",
+          "inspector": [
+            {
+              "type": "SavedSearchChartInspector",
+              "field": "chartConfig",
+              "config": {
+                "label": "Saved Search Chart",
+                "helper": "Display a Saved Search Chart"
+              }
+            },
+            {
+              "type": "DeviceVisibility",
+              "field": "deviceVisibility",
+              "config": {
+                "label": "Device Visibility",
+                "helper": "This control is hidden until this expression is true"
+              }
+            }
+          ],
+          "config": {
+            "label": "Saved Search Chart",
+            "name": "Saved Search Chart",
+            "placeholder": "",
+            "validation": "",
+            "fontSize": "1em",
+            "icon": "fas fa-chart-line",
+            "chartConfig": {
+              "id": "SAVED_SEARCH_CHART_ID",
+              "editable": false,
+              "full": true,
+              "displayTitle": true,
+              "displayBorder": true,
+              "displayLink": false,
+              "additionalPmql": "",
+              "height": "default"
+            },
+            "helper": null
+          }
+        }
+      ]
+    }
+  ],
+  "computed": [],
+  "watchers": [],
+  "custom_css": null
+}

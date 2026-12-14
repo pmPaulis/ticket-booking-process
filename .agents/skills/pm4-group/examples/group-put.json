@@ -1,0 +1,6 @@
+{
+  "name": "NewGroup",
+  "description": "This is a description of group",
+  "status": "ACTIVE",
+  "manager_id": 1
+}

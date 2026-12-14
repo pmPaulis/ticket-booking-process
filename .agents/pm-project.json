@@ -1,0 +1,8 @@
+{
+    "project_type": "pm4-vue-project",
+    "profile": "pm4",
+    "mcp_studio": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio",
+    "skills_lock": "pm-skills-lock.json",
+    "designer_project_id": 35,
+    "designer_project_title": "Avengers Doomsday Premiere Movie Ticket Booking Process"
+}

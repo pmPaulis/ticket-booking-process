@@ -1,0 +1,24 @@
+{
+    "mcpServers": {
+        "mcp-studio": {
+            "type": "http",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/mcp-studio"
+        },
+        "processmaker-processes": {
+            "type": "http",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/processes"
+        },
+        "processmaker-screens": {
+            "type": "http",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/screens"
+        },
+        "processmaker-data-connectors": {
+            "type": "http",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/data-connectors"
+        },
+        "processmaker-flow-genies": {
+            "type": "http",
+            "url": "https://tenant-1.ci-ef28357a3a.engk8s.processmaker.net/mcp/flow-genies"
+        }
+    }
+}

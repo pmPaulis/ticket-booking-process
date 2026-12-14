@@ -1,0 +1,7 @@
+{
+  "assignable_id": 42,
+  "assignable_type": "ProcessMaker\\Models\\User",
+  "type": "DASHBOARD",
+  "option": 17,
+  "home_page": "https://HOST/home/customize-ui/dashboards/TOKEN"
+}
