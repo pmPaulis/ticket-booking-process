@@ -1,0 +1,42 @@
+title: ticket-booking-session-select
+description: Avengers Doomsday Premiere - Select movie session and number of tickets
+type: FORM
+category: Uncategorized
+config:
+  - name: Page 1
+    order: 1
+    items:
+      - uuid: 11111111-1111-4111-8111-111111111101
+        component: VueComponentRenderTemplate
+        editor-component: VueComponentRenderTemplate
+        editor-control: VueComponentRenderTemplate
+        label: Session Select Screen
+        inspector: []
+        config:
+          icon: fas fa-film
+          name: sessionSelectScreen
+          contentVue: '<SessionSelectScreen v-model="data" :submit="submit" />'
+          handlerVue: |
+            return {
+              created() {
+                if (this.data && !this.data.sessionId) {
+                  this.$set(this.data, 'sessionId', 'premiere-7pm');
+                }
+                if (this.data && !this.data.ticketCount) {
+                  this.$set(this.data, 'ticketCount', 2);
+                }
+              }
+            };
+          components:
+            - name: SessionSelectScreen
+              key: '@/projects/ticketBooking/sessionSelect/SessionSelectScreen.vue'
+computed: []
+watchers: []
+custom_css: null
+preview_presets:
+  - title: Empty / start
+    data: '{}'
+  - title: Happy path
+    data: '{"sessionId":"premiere-7pm","ticketCount":2}'
+  - title: Group booking
+    data: '{"sessionId":"premiere-1030pm","ticketCount":6}'

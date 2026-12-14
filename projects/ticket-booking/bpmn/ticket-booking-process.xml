@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL"
+  xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+  xmlns:dc="http://www.omg.org/spec/DD/20100524/DC"
+  xmlns:di="http://www.omg.org/spec/DD/20100524/DI"
+  xmlns:pm="http://processmaker.com/BPMN/2.0/Schema.xsd"
+  id="Definitions_TicketBooking"
+  targetNamespace="http://bpmn.io/schema/bpmn">
+  <bpmn:process id="Process_TicketBooking" name="Avengers Doomsday Premiere Movie Ticket Booking" isExecutable="true">
+    <bpmn:startEvent id="StartEvent_1" name="Start Booking">
+      <bpmn:outgoing>Flow_1</bpmn:outgoing>
+    </bpmn:startEvent>
+
+    <bpmn:userTask id="Task_SelectSession" name="Select Session &amp; Tickets" pm:screenRef="${screen:ticket-booking-session-select}" pm:assignment="requester" pm:allowInterstitial="false">
+      <bpmn:incoming>Flow_1</bpmn:incoming>
+      <bpmn:outgoing>Flow_2</bpmn:outgoing>
+    </bpmn:userTask>
+
+    <bpmn:userTask id="Task_SelectSeats" name="Select Preferred Seats" pm:screenRef="${screen:ticket-booking-seat-map}" pm:assignment="requester" pm:allowInterstitial="false">
+      <bpmn:incoming>Flow_2</bpmn:incoming>
+      <bpmn:outgoing>Flow_3</bpmn:outgoing>
+    </bpmn:userTask>
+
+    <bpmn:userTask id="Task_Checkout" name="Review &amp; Complete Purchase" pm:screenRef="${screen:ticket-booking-checkout}" pm:assignment="requester" pm:allowInterstitial="false">
+      <bpmn:incoming>Flow_3</bpmn:incoming>
+      <bpmn:outgoing>Flow_4</bpmn:outgoing>
+    </bpmn:userTask>
+
+    <bpmn:scriptTask id="Task_ConfirmBooking" name="Confirm Booking &amp; Generate E-Ticket" pm:scriptRef="${script:ticket-booking-confirm}">
+      <bpmn:incoming>Flow_4</bpmn:incoming>
+      <bpmn:outgoing>Flow_5</bpmn:outgoing>
+    </bpmn:scriptTask>
+
+    <bpmn:userTask id="Task_Confirmation" name="Booking Confirmation" pm:screenRef="${screen:ticket-booking-confirmation}" pm:assignment="requester" pm:allowInterstitial="false">
+      <bpmn:incoming>Flow_5</bpmn:incoming>
+      <bpmn:outgoing>Flow_6</bpmn:outgoing>
+    </bpmn:userTask>
+
+    <bpmn:endEvent id="EndEvent_1" name="Booking Completed">
+      <bpmn:incoming>Flow_6</bpmn:incoming>
+    </bpmn:endEvent>
+
+    <bpmn:sequenceFlow id="Flow_1" sourceRef="StartEvent_1" targetRef="Task_SelectSession" />
+    <bpmn:sequenceFlow id="Flow_2" sourceRef="Task_SelectSession" targetRef="Task_SelectSeats" />
+    <bpmn:sequenceFlow id="Flow_3" sourceRef="Task_SelectSeats" targetRef="Task_Checkout" />
+    <bpmn:sequenceFlow id="Flow_4" sourceRef="Task_Checkout" targetRef="Task_ConfirmBooking" />
+    <bpmn:sequenceFlow id="Flow_5" sourceRef="Task_ConfirmBooking" targetRef="Task_Confirmation" />
+    <bpmn:sequenceFlow id="Flow_6" sourceRef="Task_Confirmation" targetRef="EndEvent_1" />
+  </bpmn:process>
+
+  <bpmndi:BPMNDiagram id="BPMNDiagram_TicketBooking">
+    <bpmndi:BPMNPlane id="BPMNPlane_TicketBooking" bpmnElement="Process_TicketBooking">
+      <bpmndi:BPMNShape id="Shape_StartEvent_1" bpmnElement="StartEvent_1">
+        <dc:Bounds x="150" y="182" width="36" height="36" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Task_SelectSession" bpmnElement="Task_SelectSession">
+        <dc:Bounds x="240" y="160" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Task_SelectSeats" bpmnElement="Task_SelectSeats">
+        <dc:Bounds x="410" y="160" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Task_Checkout" bpmnElement="Task_Checkout">
+        <dc:Bounds x="580" y="160" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Task_ConfirmBooking" bpmnElement="Task_ConfirmBooking">
+        <dc:Bounds x="750" y="160" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_Task_Confirmation" bpmnElement="Task_Confirmation">
+        <dc:Bounds x="920" y="160" width="120" height="80" />
+      </bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="Shape_EndEvent_1" bpmnElement="EndEvent_1">
+        <dc:Bounds x="1090" y="182" width="36" height="36" />
+      </bpmndi:BPMNShape>
+
+      <bpmndi:BPMNEdge id="Edge_Flow_1" bpmnElement="Flow_1">
+        <di:waypoint x="186" y="200" />
+        <di:waypoint x="240" y="200" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_2" bpmnElement="Flow_2">
+        <di:waypoint x="360" y="200" />
+        <di:waypoint x="410" y="200" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_3" bpmnElement="Flow_3">
+        <di:waypoint x="530" y="200" />
+        <di:waypoint x="580" y="200" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_4" bpmnElement="Flow_4">
+        <di:waypoint x="700" y="200" />
+        <di:waypoint x="750" y="200" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_5" bpmnElement="Flow_5">
+        <di:waypoint x="870" y="200" />
+        <di:waypoint x="920" y="200" />
+      </bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="Edge_Flow_6" bpmnElement="Flow_6">
+        <di:waypoint x="1040" y="200" />
+        <di:waypoint x="1090" y="200" />
+      </bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

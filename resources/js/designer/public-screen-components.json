@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "name": "SessionSelectScreen",
+    "key": "@/projects/ticketBooking/sessionSelect/SessionSelectScreen.vue"
+  },
+  {
+    "name": "SeatMapScreen",
+    "key": "@/projects/ticketBooking/seatMap/SeatMapScreen.vue"
+  },
+  {
+    "name": "CheckoutScreen",
+    "key": "@/projects/ticketBooking/checkout/CheckoutScreen.vue"
+  },
+  {
+    "name": "ConfirmationScreen",
+    "key": "@/projects/ticketBooking/confirmation/ConfirmationScreen.vue"
+  }
+]
