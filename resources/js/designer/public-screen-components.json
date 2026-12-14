@@ -14,5 +14,9 @@
   {
     "name": "ConfirmationScreen",
     "key": "@/projects/ticketBooking/confirmation/ConfirmationScreen.vue"
+  },
+  {
+    "name": "OperationsDashboardScreen",
+    "key": "@/projects/ticketBooking/operationsDashboard/OperationsDashboardScreen.vue"
   }
 ]
