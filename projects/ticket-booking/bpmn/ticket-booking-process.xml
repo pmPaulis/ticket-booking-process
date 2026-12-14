@@ -32,7 +32,7 @@
       <bpmn:outgoing>Flow_5</bpmn:outgoing>
     </bpmn:scriptTask>
 
-    <bpmn:serviceTask id="Task_SendConfirmationEmail" name="Send E-Ticket Confirmation Email" implementation="connector-send-email/processmaker-communication-email-send" pm:config="{&#34;emailServer&#34;:&#34;&#34;,&#34;type&#34;:&#34;text&#34;,&#34;subject&#34;:&#34;Avengers: Doomsday E-Tickets - Ref {{bookingReference}}&#34;,&#34;textBody&#34;:&#34;Hello {{customerName}},\n\nThank you for your purchase! Here are your Avengers: Doomsday Premiere booking details:\n\nBooking Reference: {{bookingReference}}\nSession: {{sessionLabel}}\nSeats: {{selectedSeatsText}}\nSubtotal: ${{subtotal}}\nBooking Fee: ${{bookingFee}}\nTotal Paid: ${{grandTotal}}\n\nPlease show this confirmation email at the cinema entrance.\nEnjoy the premiere!&#34;,&#34;screenRef&#34;:null,&#34;toRecipients&#34;:[{&#34;type&#34;:&#34;email&#34;,&#34;value&#34;:&#34;{{customerEmail}}&#34;}],&#34;ccRecipients&#34;:[],&#34;bccRecipients&#34;:[],&#34;attachments&#34;:[]}">
+    <bpmn:serviceTask id="Task_SendConfirmationEmail" name="Send E-Ticket Confirmation Email" implementation="connector-send-email/processmaker-communication-email-send" pm:config="{&#34;emailServer&#34;:&#34;&#34;,&#34;type&#34;:&#34;screen&#34;,&#34;subject&#34;:&#34;Avengers: Doomsday E-Tickets - Ref {{bookingReference}}&#34;,&#34;textBody&#34;:&#34;&#34;,&#34;screenRef&#34;:&#34;385&#34;,&#34;toRecipients&#34;:[{&#34;type&#34;:&#34;email&#34;,&#34;value&#34;:&#34;{{customerEmail}}&#34;}],&#34;ccRecipients&#34;:[],&#34;bccRecipients&#34;:[],&#34;attachments&#34;:[]}">
       <bpmn:incoming>Flow_5</bpmn:incoming>
       <bpmn:outgoing>Flow_6</bpmn:outgoing>
     </bpmn:serviceTask>

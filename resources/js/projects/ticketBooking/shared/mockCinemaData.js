@@ -1,8 +1,12 @@
+// eslint-disable-next-line import/no-unresolved
+import posterUrl from './avengerDoms.jpeg?inline';
+
 export const MOVIE = {
   title: 'Avengers: Doomsday',
   tagline: 'World premiere — reserved seating',
   rating: 'PG-13',
   runtime: '2h 48m',
+  posterUrl,
 };
 
 export const SESSIONS = [

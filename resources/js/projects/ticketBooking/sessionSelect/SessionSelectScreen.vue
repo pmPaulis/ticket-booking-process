@@ -1,15 +1,22 @@
 <template>
   <div class="cinema-booking">
     <header class="cinema-hero">
-      <div class="cinema-hero__badge">
-        Premiere
+      <img
+        :src="movie.posterUrl"
+        :alt="movie.title"
+        class="cinema-hero__poster"
+      >
+      <div>
+        <div class="cinema-hero__badge">
+          Premiere
+        </div>
+        <h1 class="cinema-hero__title">
+          {{ movie.title }}
+        </h1>
+        <p class="cinema-hero__meta">
+          {{ movie.rating }} · {{ movie.runtime }} · {{ movie.tagline }}
+        </p>
       </div>
-      <h1 class="cinema-hero__title">
-        {{ movie.title }}
-      </h1>
-      <p class="cinema-hero__meta">
-        {{ movie.rating }} · {{ movie.runtime }} · {{ movie.tagline }}
-      </p>
     </header>
 
     <section class="cinema-panel">
@@ -148,9 +155,21 @@ export default {
   font-family: system-ui, -apple-system, sans-serif;
 }
 .cinema-hero {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
   margin-bottom: 1.5rem;
   border-left: 4px solid var(--cinema-accent);
   padding-left: 1rem;
+}
+.cinema-hero__poster {
+  width: 76px;
+  height: 112px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid #30363d;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
 }
 .cinema-hero__badge {
   display: inline-block;

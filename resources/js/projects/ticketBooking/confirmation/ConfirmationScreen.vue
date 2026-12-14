@@ -1,14 +1,23 @@
 <template>
   <div class="ticket-pass">
-    <div class="ticket-pass__status">
-      Booking Confirmed
+    <div class="ticket-pass__header">
+      <img
+        :src="posterUrl"
+        :alt="movieTitle"
+        class="ticket-pass__poster"
+      >
+      <div>
+        <div class="ticket-pass__status">
+          Booking Confirmed
+        </div>
+        <h2 class="ticket-pass__movie">
+          {{ movieTitle }}
+        </h2>
+        <p class="ticket-pass__ref">
+          Ref: <strong>{{ bookingReference }}</strong>
+        </p>
+      </div>
     </div>
-    <h2 class="ticket-pass__movie">
-      {{ movieTitle }}
-    </h2>
-    <p class="ticket-pass__ref">
-      Ref: <strong>{{ bookingReference }}</strong>
-    </p>
 
     <div class="ticket-pass__details">
       <div>
@@ -62,6 +71,9 @@ export default {
     movieTitle() {
       return MOVIE.title;
     },
+    posterUrl() {
+      return MOVIE.posterUrl;
+    },
     bookingReference() {
       return this.value?.bookingReference || 'AVD-2026-0001';
     },
@@ -102,6 +114,21 @@ export default {
   max-width: 440px;
   border: 1px solid #30363d;
   font-family: system-ui, sans-serif;
+}
+.ticket-pass__header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+.ticket-pass__poster {
+  width: 68px;
+  height: 100px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid #30363d;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
 }
 .ticket-pass__status {
   display: inline-block;

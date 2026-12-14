@@ -5,7 +5,11 @@
     </h2>
 
     <div class="checkout__card">
-      <div class="checkout__poster" />
+      <img
+        :src="summary.posterUrl"
+        :alt="summary.movieTitle"
+        class="checkout__poster"
+      >
       <div>
         <h3 class="checkout__movie">
           {{ summary.movieTitle }}
@@ -98,6 +102,7 @@ export default {
       const seats = this.value?.selectedSeats || this.value?.seats || [];
       return {
         movieTitle: MOVIE.title,
+        posterUrl: MOVIE.posterUrl,
         sessionLabel: session.label,
         hall: session.hall,
         seats,
@@ -168,11 +173,13 @@ export default {
   margin-bottom: 1rem;
 }
 .checkout__poster {
-  width: 72px;
-  height: 108px;
-  border-radius: 6px;
-  background: linear-gradient(145deg, #6e0110, #1a1a2e);
+  width: 78px;
+  height: 116px;
+  border-radius: 8px;
+  object-fit: cover;
   flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+  border: 1px solid #30363d;
 }
 .checkout__movie {
   margin: 0 0 0.35rem;
