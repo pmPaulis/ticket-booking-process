@@ -90,3 +90,4 @@ For PM4 Vue Screen Builder screens (YAML + `VueComponentRenderTemplate`), place 
 ## Uninstall
 * Delete the plugin in **Admin › Plugins**, or run `php artisan ticket-booking-process:uninstall`
 * Use `composer remove processmaker/ticket-booking-process` to remove the package completely
+# ticket-booking-process
